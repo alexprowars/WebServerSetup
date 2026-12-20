@@ -1,0 +1,67 @@
+# Local documentation, profiles and tests
+/GUIDE.md
+/ROADMAP.md
+/TESTS.md
+/examples/
+/tests/
+
+# Local profiles, exports and runtime state
+/profiles/
+/exports/
+/private/
+/backups/
+/runs/
+*.conf
+
+# Credentials, private keys and local overrides
+.env
+.env.*
+!.env.example
+*.cnf
+*.pem
+*.key
+*.p12
+*.pfx
+.ssh/
+id_rsa
+id_ed25519
+labkey
+labkey.pub
+known_hosts
+.htpasswd
+
+# Database dumps and checksums
+*.sql
+*.sql.*
+*.dump
+
+# Local builds, VM images and test output
+/work/
+/dist/
+/tmp/
+/output/playwright/
+.playwright-cli/
+*.utm/
+*.qcow2
+*.iso
+*.command
+server-setup-*.tar.gz
+server-setup-*.tar.gz.sha256
+*.log
+*.log.*
+.cache/
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editors and operating systems
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*.bak
+*.orig
+*~

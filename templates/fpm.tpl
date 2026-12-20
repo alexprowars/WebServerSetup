@@ -1,0 +1,23 @@
+[ss-@DOMAIN@]
+user = @USER@
+group = @USER@
+listen = @SOCKET@
+listen.owner = www-data
+listen.group = www-data
+listen.mode = 0660
+pm = ondemand
+pm.max_children = @CHILDREN@
+pm.process_idle_timeout = 15s
+pm.max_requests = 500
+request_terminate_timeout = 180s
+security.limit_extensions = .php
+clear_env = yes
+php_admin_flag[display_errors] = off
+php_admin_flag[log_errors] = on
+php_admin_value[session.save_path] = @BASE@/sessions
+php_admin_value[upload_tmp_dir] = @BASE@/tmp
+php_admin_value[upload_max_filesize] = @UPLOAD_LIMIT@
+php_admin_value[post_max_size] = @POST_LIMIT@
+php_admin_value[memory_limit] = @MEMORY_LIMIT@
+php_admin_value[max_input_vars] = 10000
+php_admin_value[default_charset] = UTF-8
